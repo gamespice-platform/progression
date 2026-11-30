@@ -1,4 +1,4 @@
-[![Progression - GameSpice addon](docs/banner.png)](https://moddingcommunity.com/a/142-gs-progression)
+[![Progression - GameSpice addon](https://raw.githubusercontent.com/gamespice-platform/progression/main/docs/banner.png)](https://moddingcommunity.com/a/142-gs-progression)
 
 Godot 4.7+ addon for XP, levels, season and battle-pass tracks, daily and weekly challenges and unlock tables as a bounded document a dedicated server can validate, reporting to the TMC backbone. Part of the [GameSpice](https://github.com/gamespice-platform) addon family. It needs only [GameSpice Core](https://github.com/gamespice-platform/core).
 
