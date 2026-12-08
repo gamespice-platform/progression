@@ -6,10 +6,27 @@ A player's progression is one small Dictionary (`xp` and the tiers claimed). Eve
 
 `GSProgressionUnlocks` answers "what does this level open" from a `{id: level}` table. `GSProgression` is the live object for a HUD: it holds the state, emits `xp_changed`, `leveled_up` (with the ids the level-up unlocked) and `reward_claimed`, and hands the state to `to_dict()` / `load_dict()` so GameSpice Save or a server stores it. A flat curve (`growth` 1.0) is computed in closed form, so a huge grant never loops.
 
-## Install
+## What it does
+
+| Feature | State |
+| --- | --- |
+| XP curve and level lookups as pure functions over one small document | Works |
+| Season and battle-pass reward tracks | Works |
+| Daily and weekly challenge deal, with a reset offset | Works |
+| Unlock tables | Works |
+| Server-side validation of grants and claims, no art loaded | Works |
+| Settings layered by defaults, JSON, environment, command line (`base_xp`, `growth`, `max_level`) | Works |
+| Granting rewards, storage, currency | Not here: the game's job (see the addon's own "What it is not") |
+
+## Install / Getting started
 
 1. Copy `addons/gs_progression/` and `addons/gs_core/` into your project.
 2. Enable gs-progression in *Project > Project Settings > Plugins*.
+
+```bash
+git clone https://github.com/gamespice-platform/progression
+cp -r progression/addons/gs_progression your-project/addons/   # then enable the plugin; copy gs_core too
+```
 
 ## Quick start
 
