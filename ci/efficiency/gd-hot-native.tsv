@@ -1,0 +1,27 @@
+# gd-native
+# Baselines only shrink: scripts/<gate> --update lowers or drops entries and refuses to add.
+addons/gs_progression/core/gs_progression_challenges.gd::advance::hot_gdscript	7
+addons/gs_progression/core/gs_progression_challenges.gd::assign::hot_gdscript	3
+addons/gs_progression/core/gs_progression_challenges.gd::deal::hot_gdscript	10
+addons/gs_progression/core/gs_progression_challenges.gd::period_key::hot_gdscript	2
+addons/gs_progression/core/gs_progression_challenges.gd::roll::hot_gdscript	10
+addons/gs_progression/core/gs_progression_config.gd::cli_prefix::hot_gdscript	1
+addons/gs_progression/core/gs_progression_config.gd::env_prefix::hot_gdscript	1
+addons/gs_progression/core/gs_progression_curve.gd::level_for::hot_gdscript	13
+addons/gs_progression/core/gs_progression_curve.gd::progress::hot_gdscript	6
+addons/gs_progression/core/gs_progression_curve.gd::total_xp_for::hot_gdscript	6
+addons/gs_progression/core/gs_progression_curve.gd::xp_to_next::hot_gdscript	3
+addons/gs_progression/core/gs_progression_state.gd::grant::hot_gdscript	14
+addons/gs_progression/core/gs_progression_track.gd::_key::hot_gdscript	1
+addons/gs_progression/core/gs_progression_track.gd::claim::hot_gdscript	16
+addons/gs_progression/core/gs_progression_track.gd::claimable::hot_gdscript	5
+addons/gs_progression/core/gs_progression_unlocks.gd::_between::hot_gdscript	10
+addons/gs_progression/core/gs_progression_unlocks.gd::is_unlocked::hot_gdscript	1
+addons/gs_progression/core/gs_progression_unlocks.gd::level_of::hot_gdscript	1
+addons/gs_progression/core/gs_progression_unlocks.gd::unlocked_at::hot_gdscript	1
+addons/gs_progression/runtime/gs_progression.gd::claim::hot_gdscript	6
+addons/gs_progression/runtime/gs_progression.gd::grant::hot_gdscript	8
+addons/gs_progression/runtime/gs_progression.gd::is_unlocked::hot_gdscript	1
+addons/gs_progression/runtime/gs_progression.gd::level::hot_gdscript	1
+addons/gs_progression/runtime/gs_progression.gd::progress::hot_gdscript	1
+addons/gs_progression/runtime/gs_progression.gd::xp::hot_gdscript	1
